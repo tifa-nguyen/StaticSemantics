@@ -1,0 +1,6 @@
+Code
+12
+Begin
+Scribe Id1 ;
+.
+End

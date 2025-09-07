@@ -1,0 +1,7 @@
+Code
+12
+Begin
+Var Id1 .
+Scribe Id1 ;
+.
+End

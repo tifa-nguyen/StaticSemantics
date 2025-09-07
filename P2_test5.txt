@@ -1,0 +1,10 @@
+Code
+12
+Begin
+Var Id4gh23 .
+Var Vbg .
+Var K68d031 .
+Var Zbg .
+Scribe Id4gh23 ;
+.
+End
